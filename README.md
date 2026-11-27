@@ -8,3 +8,7 @@ Exports live in [`design/`](design/):
 
 - `desktop-home.png` – desktop home page (nav, hero with search, category chips, trending wallpaper grid, footer)
 - `components.png` – reusable components (buttons, tags, wallpaper card, image placeholder, nav, footer)
+
+## Documentation
+
+- [Project proposal (PDF)](docs/AnimeWalls_Project_Proposal.pdf)
